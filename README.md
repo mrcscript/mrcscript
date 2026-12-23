@@ -8,7 +8,7 @@ Building practical software, developer tools, and automation.
 
 <img src="https://img.shields.io/badge/FOCUS-Software%20%26%20Automation-0D1117?style=for-the-badge&labelColor=0D1117&color=2563EB" alt="Focus: Software and Automation" />
 
-<a href="https://github.com/sakahr315">
+<a href="https://github.com/mrcscript">
   <img src="https://img.shields.io/badge/GitHub-mrcscript-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub: mrcscript" />
 </a>
 
